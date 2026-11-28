@@ -2,6 +2,8 @@ module github.com/chatbotkit/terraform-sdk
 
 go 1.26.10
 
+toolchain go1.26.11
+
 require (
 	github.com/hashicorp/terraform-plugin-framework v1.15.0
 	github.com/hashicorp/terraform-plugin-go v0.29.0
